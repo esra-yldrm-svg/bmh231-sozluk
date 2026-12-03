@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan adını, o siteyi barındıran sunucunun IP adresine çeviren sistem. İnsanlar isimleri, bilgisayarlar ise sayıları kullandığı için bu çeviriye ihtiyaç var.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazınca önce DNS sorgusu yapılır ve sitenin IP adresi öğrenilir; telefon rehberinde isme bakıp numarayı bulmak gibi."
+  },
+  {
+    "id": 2,
+    "terim": "Durum kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun bir isteğe verdiği yanıtın sonucunu gösteren üç haneli sayı. 2xx başarı, 3xx yönlendirme, 4xx istemci hatası, 5xx sunucu hatası anlamına gelir.",
+    "ornek": "Sayfa sorunsuz gelirse 200 OK, olmayan bir adrese gidilirse 404 Not Found döner."
+  },
+  {
+    "id": 3,
+    "terim": "HTTP isteği",
+    "ingilizce": "HTTP Request",
+    "hafta": 3,
+    "tanim": "Tarayıcının bir kaynağı (sayfa, resim, veri) almak ya da göndermek için sunucuya yolladığı mesaj. İçinde yöntem (GET, POST gibi), adres ve başlıklar bulunur.",
+    "ornek": "Bir sayfayı açtığımızda Network sekmesinde görünen her satır ayrı bir HTTP isteğidir; bozok.edu.tr açılırken 134 istek yapıldı."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Dosyalardaki değişiklikleri adım adım kaydeden sürüm kontrol sistemi. Böylece eski bir hâle dönmek ve birlikte çalışmak kolaylaşır.",
+    "ornek": "Ödev dosyasını bozduğumda Git sayesinde dünkü çalışan hâline geri dönebilirim; oyundaki kayıt noktaları gibi."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Projede yapılan değişikliklerin bir açıklama mesajıyla birlikte kalıcı olarak kaydedilmesi. Her commit projenin o anki fotoğrafı gibidir.",
+    "ornek": "git commit -m \"README eklendi\" komutuyla README dosyasını eklediğimi kaydederim."
+  },
+  {
+    "id": 6,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir projenin tüm dosyalarını ve bu dosyaların değişiklik geçmişini tutan klasör. GitHub'da tutulan depolara internetten erişilebilir.",
+    "ornek": "bmh231-sozluk adlı GitHub deposunda README.md ve kavramlar.json dosyaları bulunuyor."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik etiket",
+    "ingilizce": "Semantic Tag",
+    "hafta": 5,
+    "tanim": "İçeriğin görünüşünü değil anlamını belirten HTML etiketi. Tarayıcıların, ekran okuyucuların ve arama motorlarının sayfayı daha iyi anlamasını sağlar.",
+    "ornek": "Menü için <div> yerine <nav>, sayfa altı için <footer> kullanmak; MDN sözlüğünde <header>, <nav>, <main> ve <footer> kullanılmış."
+  },
+  {
+    "id": 8,
+    "terim": "CSS seçici",
+    "ingilizce": "CSS Selector",
+    "hafta": 5,
+    "tanim": "CSS kuralının sayfadaki hangi öğelere uygulanacağını belirten ifade. Etiket adı, sınıf (.) ya da id (#) ile seçim yapılabilir.",
+    "ornek": ".kart { border: 1px solid gray; } kuralı, class=\"kart\" olan tüm öğelere çerçeve ekler."
+  },
+  {
+    "id": 9,
+    "terim": "Kutu modeli",
+    "ingilizce": "Box Model",
+    "hafta": 5,
+    "tanim": "Her HTML öğesinin içerik, iç boşluk (padding), kenarlık (border) ve dış boşluktan (margin) oluşan bir kutu olarak düşünülmesi. Öğenin ekranda kapladığı alan bu katmanların toplamıdır.",
+    "ornek": "Bir resim çerçevesi gibi: fotoğraf içerik, paspartu padding, çerçeve border, duvardaki diğer çerçeveyle arasındaki boşluk margin."
+  },
+  {
+    "id": 10,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML sayfasını bellekte ağaç yapısında nesneler olarak tutması. JavaScript bu ağaç üzerinden sayfadaki öğeleri okuyup değiştirebilir.",
+    "ornek": "document.querySelector(\"h1\").textContent = \"Merhaba\"; satırı sayfadaki başlığın yazısını değiştirir."
+  },
+  {
+    "id": 11,
+    "terim": "Olay dinleyici",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Bir öğede tıklama, yazı yazma gibi bir olay olduğunda çalışacak fonksiyonu belirleyen yapı. addEventListener ile eklenir.",
+    "ornek": "Arama kutusuna her harf yazıldığında input olayı tetiklenir ve kavram listesi süzülür; kapı zilinin çalınca ses vermesi gibi."
+  },
+  {
+    "id": 12,
+    "terim": "Değişken",
+    "ingilizce": "Variable",
+    "hafta": 6,
+    "tanim": "Programda bir değeri saklamak için ona verilen isim. JavaScript'te let, const ya da var ile tanımlanır.",
+    "ornek": "let puan = 85; ifadesinde puan değişkeni 85 değerini tutar; üzerine isim yazılmış bir kutu gibi."
+  },
+  {
+    "id": 13,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri anahtar-değer çiftleriyle düz metin olarak saklamaya ve taşımaya yarayan biçim. Anahtarlar ve metinler çift tırnak içinde yazılır, son elemandan sonra virgül konmaz.",
+    "ornek": "Bu kavramlar.json dosyası da bir JSON dizisidir: { \"terim\": \"DNS\", \"hafta\": 3 }."
+  },
+  {
+    "id": 14,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "Bir programın başka bir programdan veri ya da hizmet istemesi için belirlenmiş kurallar ve adresler bütünü. Web API'leri genellikle JSON döndürür.",
+    "ornek": "Restoranda garson gibi: müşteri (tarayıcı) siparişi garsona (API) verir, garson mutfaktan (sunucu) yemeği getirir. MDN'deki /api/v1/whoami bir API adresidir."
+  },
+  {
+    "id": 15,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "Henüz tamamlanmamış ama ileride sonuçlanacak bir işlemi temsil eden JavaScript nesnesi. İşlem başarılı olursa then, hata olursa catch çalışır.",
+    "ornek": "fetch(\"kavramlar.json\") hemen veri değil bir Promise döndürür; kafede sipariş verince aldığımız sıra fişi gibi."
+  },
+  {
+    "id": 16,
+    "terim": "Async/await",
+    "ingilizce": "Async/Await",
+    "hafta": 7,
+    "tanim": "Promise ile çalışan asenkron kodu, sırayla çalışan normal kod gibi okunabilir yazmayı sağlayan söz dizimi. await, sonucun gelmesini bekler ama sayfayı dondurmaz.",
+    "ornek": "async function yukle() { const yanit = await fetch(\"kavramlar.json\"); const veri = await yanit.json(); }"
+  },
+  {
+    "id": 17,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Kendi görünümü ve davranışı olan, tekrar tekrar kullanılabilen arayüz parçası. Büyük sayfalar küçük bileşenlerin birleşmesiyle kurulur.",
+    "ornek": "Sözlükteki her kavram kartı bir bileşen olabilir; MDN'deki <mdn-search-button> da bir bileşendir. Lego parçaları gibi."
+  },
+  {
+    "id": 18,
+    "terim": "Frontend framework",
+    "ingilizce": "Frontend Framework",
+    "hafta": 9,
+    "tanim": "Tarayıcıda çalışan arayüzleri bileşenler ve hazır yapılarla daha düzenli geliştirmeyi sağlayan kütüphane ya da çatı. React, Vue ve Angular en bilinenleridir.",
+    "ornek": "Vue ile yapılmış bir sitede Elements sekmesinde data-v- öznitelikleri, Angular sitesinde ng-version görülür."
+  }
+]
