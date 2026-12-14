@@ -1,0 +1,185 @@
+/* BMH231 Kavram Sözlüğü – Esra Yıldırım */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1f2933;
+  background-color: #f4f6f9;
+}
+
+/* Üst bölüm */
+.site-basi {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #ffffff;
+  background-color: #1d4ed8;
+}
+
+.site-basi h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.site-basi p {
+  max-width: 40rem;
+  margin: 0.25rem auto;
+}
+
+.yazar {
+  font-weight: 600;
+}
+
+/* Araç çubuğu: Flexbox */
+.arac-cubugu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 1100px;
+  margin: 1.5rem auto 0;
+  padding: 0 1rem;
+}
+
+.arama {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 250px;
+}
+
+.arama label {
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.arama input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #9aa5b1;
+  border-radius: 8px;
+}
+
+.arama input:focus {
+  border-color: #1d4ed8;
+  outline: 3px solid #bfdbfe;
+}
+
+.hafta-dugmeleri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.hafta-dugmeleri button {
+  padding: 0.5rem 0.9rem;
+  font-size: 0.95rem;
+  color: #1d4ed8;
+  background-color: #ffffff;
+  border: 2px solid #1d4ed8;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.hafta-dugmeleri button:hover,
+.hafta-dugmeleri button:focus-visible,
+.hafta-dugmeleri .secili {
+  color: #ffffff;
+  background-color: #1d4ed8;
+}
+
+/* Kart listesi: Grid */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2rem;
+}
+
+.bolum-baslik {
+  margin: 0 0 1rem;
+  font-size: 1.4rem;
+}
+
+.kartlar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.25rem;
+}
+
+.kartlar .bolum-baslik {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+/* Kart */
+.kart {
+  padding: 1.25rem;
+  background-color: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  overflow-wrap: break-word;
+}
+
+.kart h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #102a43;
+}
+
+.ingilizce {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 400;
+  font-style: italic;
+  color: #52606d;
+}
+
+.etiket {
+  display: inline-block;
+  margin: 0.6rem 0;
+  padding: 0.15rem 0.7rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #7c2d12;
+  background-color: #fed7aa;
+  border-radius: 999px;
+}
+
+.ornek {
+  margin-bottom: 0;
+  padding: 0.6rem 0.75rem;
+  background-color: #f0f4f8;
+  border-left: 4px solid #1d4ed8;
+  border-radius: 4px;
+}
+
+/* Alt bölüm */
+.site-sonu {
+  padding: 1rem;
+  text-align: center;
+  color: #ffffff;
+  background-color: #243b53;
+}
+
+.site-sonu p {
+  margin: 0;
+}
+
+/* Telefon genişliği */
+@media (max-width: 480px) {
+  .site-basi h1 {
+    font-size: 1.6rem;
+  }
+
+  .hafta-dugmeleri button {
+    padding: 0.4rem 0.7rem;
+    font-size: 0.9rem;
+  }
+}
