@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BMH231 Web Programlama dersindeki kavramların Türkçe tanımları, İngilizce karşılıkları ve örnekleriyle hazırlanmış kavram sözlüğü.">
+  <title>BMH231 Kavram Sözlüğü – Esra Yıldırım</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="site-basi">
+    <h1>BMH231 Kavram Sözlüğü</h1>
+    <p>Web Programlama dersinde öğrendiğim kavramları kendi cümlelerimle açıkladığım, örneklerle desteklediğim bir sözlük.</p>
+    <p class="yazar">Hazırlayan: Esra Yıldırım</p>
+  </header>
+
+  <nav class="arac-cubugu" aria-label="Arama ve hafta süzgeci">
+    <div class="arama">
+      <label for="arama-kutusu">Kavram ara</label>
+      <input type="search" id="arama-kutusu" name="arama" placeholder="ör. DNS, JSON, DOM">
+    </div>
+    <div class="hafta-dugmeleri">
+      <button type="button" class="secili" aria-pressed="true">Tümü</button>
+      <button type="button" aria-pressed="false">Hafta 3</button>
+      <button type="button" aria-pressed="false">Hafta 4</button>
+      <button type="button" aria-pressed="false">Hafta 5</button>
+      <button type="button" aria-pressed="false">Hafta 6</button>
+      <button type="button" aria-pressed="false">Hafta 7</button>
+      <button type="button" aria-pressed="false">Hafta 8</button>
+      <button type="button" aria-pressed="false">Hafta 9</button>
+      <button type="button" aria-pressed="false">Hafta 10</button>
+      <button type="button" aria-pressed="false">Hafta 11</button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="kartlar" aria-labelledby="kartlar-baslik">
+      <h2 id="kartlar-baslik" class="bolum-baslik">Kavramlar</h2>
+
+      <article class="kart">
+        <h3>DNS <span class="ingilizce">Domain Name System</span></h3>
+        <p class="etiket">Hafta 3</p>
+        <p>İnsanların hatırladığı alan adlarını, bilgisayarların kullandığı IP adreslerine dönüştüren sistemdir. İnternetin telefon rehberi gibi çalışır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Tarayıcıya bozok.edu.tr yazdığımda, sayfa gelmeden önce DNS bu adın hangi IP adresine ait olduğunu bulur.</p>
+      </article>
+
+      <article class="kart">
+        <h3>Durum kodu <span class="ingilizce">HTTP Status Code</span></h3>
+        <p class="etiket">Hafta 3</p>
+        <p>Sunucunun bir isteğe verdiği yanıtın sonucunu gösteren üç haneli sayıdır. 2xx başarıyı, 3xx yönlendirmeyi, 4xx istemci hatasını, 5xx sunucu hatasını anlatır.</p>
+        <p class="ornek"><strong>Örnek:</strong> bozok.edu.tr açıldığında belge isteği 200 OK döndü; olmayan bir sayfaya gidince 404 Not Found görülür.</p>
+      </article>
+
+      <article class="kart">
+        <h3>Commit <span class="ingilizce">Commit</span></h3>
+        <p class="etiket">Hafta 4</p>
+        <p>Git'te yapılan değişikliklerin açıklamalı bir anlık kaydıdır. Her commit'in kimin, ne zaman ve ne yaptığını gösteren bir mesajı vardır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Depoma README.md ekledikten sonra "README eklendi" mesajıyla bir commit oluşturdum.</p>
+      </article>
+
+      <article class="kart">
+        <h3>Semantik etiket <span class="ingilizce">Semantic Element</span></h3>
+        <p class="etiket">Hafta 5</p>
+        <p>Görünüşünü değil, içeriğin ne anlama geldiğini anlatan HTML etiketidir. Arama motorlarının ve ekran okuyucuların sayfayı doğru anlamasına yardım eder.</p>
+        <p class="ornek"><strong>Örnek:</strong> Menüyü div yerine nav ile, sayfanın asıl içeriğini main ile yazmak.</p>
+      </article>
+
+      <article class="kart">
+        <h3>Kutu modeli <span class="ingilizce">Box Model</span></h3>
+        <p class="etiket">Hafta 5</p>
+        <p>Tarayıcının her HTML öğesini içerik, iç boşluk (padding), kenarlık (border) ve dış boşluktan (margin) oluşan bir kutu olarak düşünmesidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bir tabloyu çerçeveye koymak gibidir: resim içerik, paspartu padding, çerçeve border, duvardaki boşluk margin olur.</p>
+      </article>
+
+      <article class="kart">
+        <h3>DOM <span class="ingilizce">Document Object Model</span></h3>
+        <p class="etiket">Hafta 6</p>
+        <p>Tarayıcının HTML belgesini ağaç şeklinde nesnelere dönüştürdüğü yapıdır. JavaScript bu ağaç üzerinden sayfadaki öğeleri okuyup değiştirebilir.</p>
+        <p class="ornek"><strong>Örnek:</strong> document.querySelector("h1").textContent = "Merhaba"; satırı sayfadaki başlığın yazısını değiştirir.</p>
+      </article>
+
+      <article class="kart">
+        <h3>JSON <span class="ingilizce">JavaScript Object Notation</span></h3>
+        <p class="etiket">Hafta 7</p>
+        <p>Verileri anahtar-değer çiftleri ve diziler hâlinde yazmaya yarayan, metin tabanlı bir veri biçimidir. Anahtarlar çift tırnak içinde yazılır ve son elemandan sonra virgül konmaz.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bu sözlükteki kavramların hepsi kavramlar.json dosyasında JSON biçiminde saklanıyor.</p>
+      </article>
+
+      <article class="kart">
+        <h3>Bileşen <span class="ingilizce">Component</span></h3>
+        <p class="etiket">Hafta 9</p>
+        <p>Arayüzün kendi HTML'i, stili ve davranışı olan, tekrar kullanılabilir bir parçasıdır. React, Vue ve Angular sayfaları bileşenlerden kurar.</p>
+        <p class="ornek"><strong>Örnek:</strong> Lego parçaları gibidir: bir KavramKarti bileşeni yazıp her kavram için tekrar kullanabilirim.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-sonu">
+    <p>BMH231 Web Programlama • Öğrenci No: 16008125057 • 2026</p>
+  </footer>
+</body>
+</html>
