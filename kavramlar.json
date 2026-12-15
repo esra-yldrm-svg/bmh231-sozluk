@@ -142,5 +142,77 @@
     "hafta": 9,
     "tanim": "Tarayıcıda çalışan arayüzleri bileşenler ve hazır yapılarla daha düzenli geliştirmeyi sağlayan kütüphane ya da çatı. React, Vue ve Angular en bilinenleridir.",
     "ornek": "Vue ile yapılmış bir sitede Elements sekmesinde data-v- öznitelikleri, Angular sitesinde ng-version görülür."
+  },
+  {
+    "id": 19,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfanın içeriğinin tarayıcıda JavaScript ile oluşturulmasıdır. Sunucu neredeyse boş bir HTML gönderir, kartlar ve yazılar sonradan JavaScript ile eklenir.",
+    "ornek": "Ctrl+U ile kaynağa baktığımda sadece <div id=\"root\"></div> görüyorsam sayfa büyük ihtimalle CSR ile yapılmıştır."
+  },
+  {
+    "id": 20,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Her istekte sayfanın HTML'inin sunucuda hazırlanıp tarayıcıya dolu gelmesidir. Sayfa açılır açılmaz içerik görünür.",
+    "ornek": "Yemeğin mutfakta pişip masaya hazır gelmesi gibi; tarayıcı bir şey hazırlamaz, sadece gelen sayfayı gösterir."
+  },
+  {
+    "id": 21,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfaların HTML'inin baştan bir kere hazırlanıp dosya olarak saklanmasıdır. Kim girerse girsin aynı hazır dosya gönderilir, bu yüzden çok hızlıdır.",
+    "ornek": "Benim bu sözlüğüm de hazır HTML dosyalarından oluştuğu için SSG'ye benziyor."
+  },
+  {
+    "id": 22,
+    "terim": "Hidrasyon",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Sunucudan hazır gelen HTML'e sonradan JavaScript'in bağlanıp düğmeleri çalışır hâle getirmesidir.",
+    "ornek": "Sayfa açılınca kartlar hemen görünür ama düğmeler JavaScript yüklenince tıklanabilir olur."
+  },
+  {
+    "id": 23,
+    "terim": "Metaframework",
+    "ingilizce": "Metaframework",
+    "hafta": 10,
+    "tanim": "React veya Vue gibi bir framework'ün üstüne kurulan, SSR ve SSG gibi şeyleri hazır getiren daha büyük bir yapıdır.",
+    "ornek": "Next.js React için, Nuxt da Vue için kullanılan bir metaframework'tür."
+  },
+  {
+    "id": 24,
+    "terim": "Backend",
+    "ingilizce": "Backend",
+    "hafta": 11,
+    "tanim": "Sitenin kullanıcının görmediği, sunucuda çalışan kısmıdır. Verileri saklar ve istek gelince cevap verir.",
+    "ornek": "Lokantada salonu frontend'e, mutfağı backend'e benzetebiliriz; yemek mutfakta hazırlanır."
+  },
+  {
+    "id": 25,
+    "terim": "Node.js",
+    "ingilizce": "Node.js",
+    "hafta": 11,
+    "tanim": "JavaScript'i tarayıcı dışında, bilgisayarda ya da sunucuda çalıştırmamızı sağlayan bir ortamdır. Böylece backend'i de JavaScript ile yazabiliyoruz.",
+    "ornek": "Ödev 2'de sunucu.js dosyamı node ile çalıştırıp localhost:3000'de açmıştım."
+  },
+  {
+    "id": 26,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "Verilere adresler üzerinden ulaşılan ve GET, POST, DELETE gibi HTTP yöntemleriyle işlem yapılan bir API yazma şeklidir.",
+    "ornek": "Ödev 2'de GET /api/etkinlikler tüm etkinlikleri, GET /api/etkinlikler/2 ise sadece 2 numaralı etkinliği getiriyordu."
+  },
+  {
+    "id": 27,
+    "terim": "Veritabanı",
+    "ingilizce": "Database",
+    "hafta": 11,
+    "tanim": "Verilerin düzenli ve kalıcı şekilde saklandığı yerdir. İstenen veri hızlıca bulunup getirilebilir.",
+    "ornek": "Şu an kavramları bir JSON dosyasında tutuyorum, ileride bunları bir veritabanında saklayabilirim."
   }
 ]
