@@ -183,3 +183,17 @@ main {
     font-size: 0.9rem;
   }
 }
+
+/* Yükleniyor / hata yazısı */
+.durum {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-style: italic;
+  color: #52606d;
+}
+
+.durum.hata {
+  font-style: normal;
+  font-weight: 700;
+  color: #b91c1c;
+}
