@@ -2,6 +2,7 @@
 
 let kavramlar = [];
 
+const kartlarKutusu = document.querySelector("#kartlar");
 const durumYazisi = document.querySelector("#durum");
 
 async function kavramlariYukle() {
@@ -10,13 +11,52 @@ async function kavramlariYukle() {
     if (!yanit.ok) throw new Error("HTTP " + yanit.status);
     kavramlar = await yanit.json();
 
-    console.log(kavramlar);
-    durumYazisi.textContent = kavramlar.length + " kavram yüklendi";
+    kartlariCiz(kavramlar);
   } catch (hata) {
     console.error(hata);
     durumYazisi.textContent = "Kavramlar yüklenemedi (" + hata.message + "). Sayfayı yenilemeyi deneyin.";
     durumYazisi.classList.add("hata");
   }
+}
+
+// Ödev 4'teki kart yapısının aynısını JavaScript ile oluşturuyorum
+function kartOlustur(kavram) {
+  const kart = document.createElement("article");
+  kart.className = "kart";
+
+  const baslik = document.createElement("h3");
+  baslik.textContent = kavram.terim + " ";
+
+  const ingilizce = document.createElement("span");
+  ingilizce.className = "ingilizce";
+  ingilizce.textContent = kavram.ingilizce;
+  baslik.appendChild(ingilizce);
+
+  const etiket = document.createElement("p");
+  etiket.className = "etiket";
+  etiket.textContent = "Hafta " + kavram.hafta;
+
+  const tanim = document.createElement("p");
+  tanim.textContent = kavram.tanim;
+
+  const ornek = document.createElement("p");
+  ornek.className = "ornek";
+  const ornekBaslik = document.createElement("strong");
+  ornekBaslik.textContent = "Örnek: ";
+  ornek.append(ornekBaslik, kavram.ornek);
+
+  kart.append(baslik, etiket, tanim, ornek);
+  return kart;
+}
+
+function kartlariCiz(liste) {
+  kartlarKutusu.innerHTML = "";
+
+  for (const kavram of liste) {
+    kartlarKutusu.appendChild(kartOlustur(kavram));
+  }
+
+  durumYazisi.textContent = liste.length + " kavram gösteriliyor";
 }
 
 kavramlariYukle();
