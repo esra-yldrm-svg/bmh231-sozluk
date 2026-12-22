@@ -88,9 +88,15 @@ body {
 }
 
 .hafta-dugmeleri button:hover,
-.hafta-dugmeleri button:focus-visible,
-.hafta-dugmeleri .secili {
+.hafta-dugmeleri button:focus-visible {
+  background-color: #dbeafe;
+}
+
+.hafta-dugmeleri .secili,
+.hafta-dugmeleri .secili:hover,
+.hafta-dugmeleri .secili:focus-visible {
   color: #ffffff;
+  font-weight: 700;
   background-color: #1d4ed8;
 }
 

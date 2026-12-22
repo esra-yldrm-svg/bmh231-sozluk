@@ -1,10 +1,12 @@
 // BMH231 Kavram Sözlüğü – Esra Yıldırım
 
 let kavramlar = [];
+let seciliHafta = "hepsi";
 
 const kartlarKutusu = document.querySelector("#kartlar");
 const durumYazisi = document.querySelector("#durum");
 const aramaKutusu = document.querySelector("#arama-kutusu");
+const haftaDugmeleri = document.querySelector(".hafta-dugmeleri");
 
 async function kavramlariYukle() {
   try {
@@ -12,11 +14,30 @@ async function kavramlariYukle() {
     if (!yanit.ok) throw new Error("HTTP " + yanit.status);
     kavramlar = await yanit.json();
 
+    haftaDugmeleriniOlustur();
     listeyiGuncelle();
   } catch (hata) {
     console.error(hata);
     durumYazisi.textContent = "Kavramlar yüklenemedi (" + hata.message + "). Sayfayı yenilemeyi deneyin.";
     durumYazisi.classList.add("hata");
+  }
+}
+
+// düğmeleri elle yazmak yerine json'da hangi haftalar varsa onları ekliyorum
+function haftaDugmeleriniOlustur() {
+  const haftalar = [];
+  for (const k of kavramlar) {
+    if (!haftalar.includes(k.hafta)) haftalar.push(k.hafta);
+  }
+  haftalar.sort((a, b) => a - b);
+
+  for (const h of haftalar) {
+    const dugme = document.createElement("button");
+    dugme.type = "button";
+    dugme.dataset.hafta = h;
+    dugme.setAttribute("aria-pressed", "false");
+    dugme.textContent = "Hafta " + h;
+    haftaDugmeleri.appendChild(dugme);
   }
 }
 
@@ -65,19 +86,38 @@ function kartlariCiz(liste) {
   durumYazisi.textContent = liste.length + " kavram gösteriliyor";
 }
 
+// arama ve hafta süzgeci birlikte burada uygulanıyor
 // arama terimde ve tanımda yapılıyor, "tr" yazınca İ ile i eşleşiyor
 function listeyiGuncelle() {
   const aranan = aramaKutusu.value.trim().toLocaleLowerCase("tr");
 
   const sonuc = kavramlar.filter((k) => {
+    const haftaUyuyor = seciliHafta === "hepsi" || String(k.hafta) === seciliHafta;
     const terim = k.terim.toLocaleLowerCase("tr");
     const tanim = k.tanim.toLocaleLowerCase("tr");
-    return terim.includes(aranan) || tanim.includes(aranan);
+    const aramaUyuyor = terim.includes(aranan) || tanim.includes(aranan);
+    return haftaUyuyor && aramaUyuyor;
   });
 
   kartlariCiz(sonuc);
 }
 
 aramaKutusu.addEventListener("input", listeyiGuncelle);
+
+// her düğmeye ayrı dinleyici yerine kapsayıcıya bir tane ekledim
+haftaDugmeleri.addEventListener("click", (olay) => {
+  const dugme = olay.target.closest("button");
+  if (!dugme) return;
+
+  for (const d of haftaDugmeleri.querySelectorAll("button")) {
+    d.classList.remove("secili");
+    d.setAttribute("aria-pressed", "false");
+  }
+  dugme.classList.add("secili");
+  dugme.setAttribute("aria-pressed", "true");
+
+  seciliHafta = dugme.dataset.hafta;
+  listeyiGuncelle();
+});
 
 kavramlariYukle();
