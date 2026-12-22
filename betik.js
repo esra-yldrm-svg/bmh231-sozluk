@@ -4,6 +4,7 @@ let kavramlar = [];
 
 const kartlarKutusu = document.querySelector("#kartlar");
 const durumYazisi = document.querySelector("#durum");
+const aramaKutusu = document.querySelector("#arama-kutusu");
 
 async function kavramlariYukle() {
   try {
@@ -11,7 +12,7 @@ async function kavramlariYukle() {
     if (!yanit.ok) throw new Error("HTTP " + yanit.status);
     kavramlar = await yanit.json();
 
-    kartlariCiz(kavramlar);
+    listeyiGuncelle();
   } catch (hata) {
     console.error(hata);
     durumYazisi.textContent = "Kavramlar yüklenemedi (" + hata.message + "). Sayfayı yenilemeyi deneyin.";
@@ -52,11 +53,31 @@ function kartOlustur(kavram) {
 function kartlariCiz(liste) {
   kartlarKutusu.innerHTML = "";
 
+  if (liste.length === 0) {
+    durumYazisi.textContent = "Aramanıza uygun kavram yok.";
+    return;
+  }
+
   for (const kavram of liste) {
     kartlarKutusu.appendChild(kartOlustur(kavram));
   }
 
   durumYazisi.textContent = liste.length + " kavram gösteriliyor";
 }
+
+// arama terimde ve tanımda yapılıyor, "tr" yazınca İ ile i eşleşiyor
+function listeyiGuncelle() {
+  const aranan = aramaKutusu.value.trim().toLocaleLowerCase("tr");
+
+  const sonuc = kavramlar.filter((k) => {
+    const terim = k.terim.toLocaleLowerCase("tr");
+    const tanim = k.tanim.toLocaleLowerCase("tr");
+    return terim.includes(aranan) || tanim.includes(aranan);
+  });
+
+  kartlariCiz(sonuc);
+}
+
+aramaKutusu.addEventListener("input", listeyiGuncelle);
 
 kavramlariYukle();
