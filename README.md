@@ -1,6 +1,6 @@
 # BMH231 Kavram Sözlüğü
 
-BMH231 Web Programlama dersinde gördüğümüz kavramları kendi cümlelerimle yazdığım bir sözlük sitesi. Bu ödevde sayfanın HTML ve CSS kısmını yaptım ve siteyi GitHub Pages ile yayınladım.
+BMH231 Web Programlama dersinde gördüğümüz kavramları kendi cümlelerimle yazdığım bir sözlük sitesi. Ödev 4'te sayfanın sadece HTML ve CSS kısmı vardı. Finalde kartları elle yazmayı bıraktım, artık `kavramlar.json`'dan JavaScript ile geliyorlar. Arama kutusu ve hafta düğmeleri de çalışıyor.
 
 ## Site Adresi
 
@@ -9,26 +9,28 @@ https://esra-yldrm-svg.github.io/bmh231-sozluk/
 ## Kullandıklarım
 
 - HTML (semantik etiketler)
-- CSS (Flexbox, Grid, telefon görünümü)
+- CSS (Flexbox, Grid, telefon görünümü, koyu tema)
+- JavaScript (DOM, olaylar, fetch, async/await)
 - JSON
 - Git, GitHub ve GitHub Pages
 
 ## Sayfada Neler Var
 
-- Üstte sitenin adı ve benim adım
-- Bir arama kutusu ve hafta düğmeleri (Tümü, Hafta 3 – Hafta 11)
-- Kavram kartları: her kartta terim, İngilizcesi, haftası, tanımı ve bir örnek var
-- Altta ders adı, öğrenci numaram ve yıl
-
-Arama kutusu ve hafta düğmeleri şu an bir şey yapmıyor. Final projesinde kartları kavramlar.json'dan JavaScript ile oluşturup bunları çalıştıracağım.
+- Kavramlar `kavramlar.json`'dan `fetch` ile geliyor. Gelene kadar "Kavramlar yükleniyor..." yazıyor, hata olursa kırmızı bir mesaj çıkıyor.
+- Kartları `createElement` ve `textContent` ile oluşturdum, `index.html`'de elle yazılmış kart kalmadı.
+- Arama kutusuna yazdıkça liste daralıyor. Hem terimde hem tanımda arıyor, "İ" ile "i" de eşleşiyor.
+- Hafta düğmeleri json'daki haftalardan oluşuyor, seçili olan mavi görünüyor. Aramayla birlikte de çalışıyor.
+- Listenin üstünde kaç kavram gösterildiği yazıyor, bir şey bulunamazsa "Aramanıza uygun kavram yok." çıkıyor.
+- Ek özellik olarak tema düğmesi ekledim, açık ve koyu tema arasında geçiş yapıyor (`classList.toggle`).
 
 ## Dosyalar
 
 | Dosya | Ne işe yarıyor |
 |-------|----------------|
-| `index.html` | Sayfanın kendisi ve kartlar |
-| `stil.css` | Sayfanın görünüşü |
-| `kavramlar.json` | 27 kavram (id, terim, ingilizce, hafta, tanim, ornek) |
+| `index.html` | Sayfa iskeleti (kartlar artık burada değil) |
+| `stil.css` | Sayfanın görünüşü ve koyu tema |
+| `betik.js` | Veri çekme, kartları çizme, arama, hafta süzgeci, tema |
+| `kavramlar.json` | 33 kavram (id, terim, ingilizce, hafta, tanim, ornek) |
 | `README.md` | Bu dosya |
 
 ## Bilgisayarda Açmak İçin
@@ -37,7 +39,7 @@ Arama kutusu ve hafta düğmeleri şu an bir şey yapmıyor. Final projesinde ka
 git clone https://github.com/esra-yldrm-svg/bmh231-sozluk.git
 ```
 
-Sonra `index.html` dosyasını tarayıcıda ya da VS Code'da Live Server ile açmak yeterli.
+`index.html`'e çift tıklayınca `fetch` çalışmıyor. VS Code'da **Live Server** ile açmak ya da doğrudan site adresinden girmek gerekiyor.
 
 ## Geliştirici
 

@@ -48,6 +48,14 @@
     "ornek": "bmh231-sozluk adlı GitHub deposunda README.md ve kavramlar.json dosyaları bulunuyor."
   },
   {
+    "id": 28,
+    "terim": "GitHub Pages",
+    "ingilizce": "GitHub Pages",
+    "hafta": 4,
+    "tanim": "GitHub'daki bir depodaki HTML, CSS ve JS dosyalarını ücretsiz olarak web sitesi gibi yayınlayan hizmet. Sunucu kurmaya gerek kalmıyor.",
+    "ornek": "Bu sözlük de esra-yldrm-svg.github.io/bmh231-sozluk adresinden GitHub Pages ile yayınlanıyor."
+  },
+  {
     "id": 7,
     "terim": "Semantik etiket",
     "ingilizce": "Semantic Tag",
@@ -72,6 +80,22 @@
     "ornek": "Bir resim çerçevesi gibi: fotoğraf içerik, paspartu padding, çerçeve border, duvardaki diğer çerçeveyle arasındaki boşluk margin."
   },
   {
+    "id": 29,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Öğeleri tek bir satır ya da sütun boyunca dizmeye, hizalamaya ve aralarındaki boşluğu ayarlamaya yarayan CSS yerleşim yöntemi.",
+    "ornek": "Sitemin üstündeki arama kutusu ile hafta düğmelerini display: flex ve gap ile yan yana dizdim."
+  },
+  {
+    "id": 30,
+    "terim": "Grid",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 5,
+    "tanim": "Sayfayı satır ve sütunlardan oluşan bir ızgaraya bölerek öğeleri yerleştirmeyi sağlayan CSS özelliği. Kart listeleri için çok uygun.",
+    "ornek": "Kartlarımı repeat(auto-fit, minmax(250px, 1fr)) ile dizdim; ekran daralınca sütun sayısı kendiliğinden azalıyor."
+  },
+  {
     "id": 10,
     "terim": "DOM",
     "ingilizce": "Document Object Model",
@@ -94,6 +118,14 @@
     "hafta": 6,
     "tanim": "Programda bir değeri saklamak için ona verilen isim. JavaScript'te let, const ya da var ile tanımlanır.",
     "ornek": "let puan = 85; ifadesinde puan değişkeni 85 değerini tutar; üzerine isim yazılmış bir kutu gibi."
+  },
+  {
+    "id": 31,
+    "terim": "createElement",
+    "ingilizce": "createElement",
+    "hafta": 6,
+    "tanim": "JavaScript ile yeni bir HTML öğesi oluşturan metot. Oluşan öğe appendChild ya da append ile sayfaya eklenmeden ekranda görünmez.",
+    "ornek": "Final projesinde her kavram için document.createElement(\"article\") ile bir kart oluşturup kart kutusuna ekledim."
   },
   {
     "id": 13,
@@ -128,6 +160,14 @@
     "ornek": "async function yukle() { const yanit = await fetch(\"kavramlar.json\"); const veri = await yanit.json(); }"
   },
   {
+    "id": 32,
+    "terim": "fetch",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Tarayıcıdan bir adrese HTTP isteği gönderen fonksiyon. Cevabı hemen değil, bir Promise olarak döndürür; o yüzden await ile beklenir.",
+    "ornek": "await fetch(\"kavramlar.json\") satırıyla kavramları çekiyorum. Network sekmesinde Fetch/XHR filtresinde bu istek görünüyor."
+  },
+  {
     "id": 17,
     "terim": "Bileşen",
     "ingilizce": "Component",
@@ -142,6 +182,14 @@
     "hafta": 9,
     "tanim": "Tarayıcıda çalışan arayüzleri bileşenler ve hazır yapılarla daha düzenli geliştirmeyi sağlayan kütüphane ya da çatı. React, Vue ve Angular en bilinenleridir.",
     "ornek": "Vue ile yapılmış bir sitede Elements sekmesinde data-v- öznitelikleri, Angular sitesinde ng-version görülür."
+  },
+  {
+    "id": 33,
+    "terim": "Arayüz = f(durum)",
+    "ingilizce": "UI = f(state)",
+    "hafta": 9,
+    "tanim": "Ekranda görünenin, uygulamanın o anki durumuna göre hesaplanan bir sonuç olduğu fikri. Durum değişince arayüz baştan bu duruma göre çizilir.",
+    "ornek": "Sözlükte seçili hafta ve arama yazısı durumu oluşturuyor; ikisinden biri değişince kartlariCiz ekranı yeniden çiziyor."
   },
   {
     "id": 19,
