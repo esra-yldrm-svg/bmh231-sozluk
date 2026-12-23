@@ -7,6 +7,7 @@ const kartlarKutusu = document.querySelector("#kartlar");
 const durumYazisi = document.querySelector("#durum");
 const aramaKutusu = document.querySelector("#arama-kutusu");
 const haftaDugmeleri = document.querySelector(".hafta-dugmeleri");
+const temaDugmesi = document.querySelector("#tema-dugmesi");
 
 async function kavramlariYukle() {
   try {
@@ -118,6 +119,17 @@ haftaDugmeleri.addEventListener("click", (olay) => {
 
   seciliHafta = dugme.dataset.hafta;
   listeyiGuncelle();
+});
+
+// ek özellik: açık/koyu tema
+temaDugmesi.addEventListener("click", () => {
+  document.body.classList.toggle("koyu");
+
+  if (document.body.classList.contains("koyu")) {
+    temaDugmesi.textContent = "☀️ Açık tema";
+  } else {
+    temaDugmesi.textContent = "🌙 Koyu tema";
+  }
 });
 
 kavramlariYukle();

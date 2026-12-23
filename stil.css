@@ -197,3 +197,76 @@ main {
   font-weight: 700;
   color: #b91c1c;
 }
+
+/* Tema düğmesi */
+.tema-dugmesi {
+  margin-top: 0.75rem;
+  padding: 0.4rem 1rem;
+  font-size: 0.95rem;
+  color: #ffffff;
+  background-color: transparent;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.tema-dugmesi:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Koyu tema: body'ye "koyu" sınıfı eklenince bunlar geçerli oluyor */
+body.koyu {
+  color: #e4e7eb;
+  background-color: #111827;
+}
+
+body.koyu .site-basi {
+  background-color: #1e3a8a;
+}
+
+body.koyu .kart {
+  background-color: #1f2937;
+  border-color: #374151;
+}
+
+body.koyu .kart h3 {
+  color: #f3f4f6;
+}
+
+body.koyu .ingilizce,
+body.koyu .durum {
+  color: #9ca3af;
+}
+
+body.koyu .ornek {
+  background-color: #273449;
+  border-left-color: #60a5fa;
+}
+
+body.koyu .arama input {
+  color: #e4e7eb;
+  background-color: #1f2937;
+  border-color: #4b5563;
+}
+
+body.koyu .hafta-dugmeleri button {
+  color: #93c5fd;
+  background-color: #1f2937;
+  border-color: #60a5fa;
+}
+
+body.koyu .durum.hata {
+  color: #f87171;
+}
+
+body.koyu .hafta-dugmeleri button:hover,
+body.koyu .hafta-dugmeleri button:focus-visible {
+  background-color: #1e3a8a;
+}
+
+body.koyu .hafta-dugmeleri .secili,
+body.koyu .hafta-dugmeleri .secili:hover,
+body.koyu .hafta-dugmeleri .secili:focus-visible {
+  color: #111827;
+  background-color: #93c5fd;
+}
